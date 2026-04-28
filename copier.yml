@@ -1,0 +1,19 @@
+_exclude:
+    - ".git"
+    - ".DS_Store"
+    - "__pycache__"
+    - "*.pyc"
+    - ".venv"
+    - ".copier-answers.yml"
+
+project_name:
+    type: str
+    help: What is your project name?
+
+project_slug:
+  default: "{{ project_name | lower | replace(' ', '_') }}"
+  when: false
+
+build_system:
+    type: str
+    choices: ["hatchling", "setuptools"]

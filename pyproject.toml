@@ -1,0 +1,18 @@
+[project]
+name = "overhead_core"
+version = "0.0.0"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+
+build-backend = "hatchling.build"
+
+
+[tool.copier]
+_answers_file = ".copier-answers.yml"
